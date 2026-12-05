@@ -2,6 +2,11 @@
 
 
 
+سواب انجن
+https://www.beamng.com/resources/vehicle-global-strength-weight-size-and-other-values-edit-works-for-mods.14868/update?resource_update_id=29277
+
+
+
 
 
 جــيـب   (خاص) 
@@ -16,3 +21,7 @@ https://www.mediafire.com/file/nls5qcn7vy4iru5/جيب+2023+.zip/file
 
 
 
+
+شاص (خاص)
+
+https://www.mediafire.com/file/onkkcczpuq9tcie/شاص+2014+خويلد++.zip/file
