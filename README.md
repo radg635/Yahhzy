@@ -54,3 +54,11 @@ https://cdn.discordapp.com/attachments/1572667629066256494/1572667634560933958/L
 
 
 https://www.modland.net/beamng.drive-mods/cars/toyota-lc70-2025-shas-free.html
+
+
+
+
+
+https://drive.google.com/file/d/177DOGju_-WCkGsYxPxM2MAMxLtrJu2hK/view
+
+
