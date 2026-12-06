@@ -1,9 +1,3 @@
-تجميعه متعب الحياني
-
-
-
-
-
 
 سواب انجن
 https://www.beamng.com/resources/vehicle-global-strength-weight-size-and-other-values-edit-works-for-mods.14868/update?resource_update_id=29277
@@ -36,4 +30,12 @@ https://www.mediafire.com/file/49nbwsasxvxpp4o/JB_Dynamic_Overhaul_v1.5.zip/file
 
 
 
-https://cdn.discordapp.com/attachments/1570017788003622972/1578970394319392842/JB_Dynamic_Overhaul_v1.6.zip?ex=6b162245&is=6b14d0c5&hm=381eb06f70c337df32674efb8651cf8abd0347aebc177af394022f517bc271bb&
+https://www.mediafire.com/file/8tihul424pi73le/Beamng.drive_Arabic.zip/file
+
+
+
+
+
+
+
+
