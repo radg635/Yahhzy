@@ -30,7 +30,9 @@ https://www.mediafire.com/file/49nbwsasxvxpp4o/JB_Dynamic_Overhaul_v1.5.zip/file
 
 
 
-https://www.mediafire.com/file/8tihul424pi73le/Beamng.drive_Arabic.zip/file
+https://cdn.discordapp.com/attachments/1578723669264302252/1578723672653303918/Maxima_1995_-_1998_Noxx.zip?ex=6b18883e&is=6b1736be&hm=d0ef9ce40db98a9177f3b649ede3cf46ad604336c954f965bcabc515f66d53ae&
+
+
 
 
 
