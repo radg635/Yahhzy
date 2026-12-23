@@ -39,8 +39,8 @@ https://www.mediafire.com/file/gmxmoa5aog2hyds/M7_YUKON07-14.zip/file
 
 
 
-مود
-https://cdn.discordapp.com/attachments/1151884443645136918/1583998065289863209/MeTo_5shonh.zip?ex=6b2bb868&is=6b2a66e8&hm=0cef102eab424330f3c67fd4e4a91de5027d117b86a749c19198350a84c49674&
+مود ثبات
+https://www.mediafire.com/file/cvn4rxlsigew7yw/MeTo_5shonh.zip/file
 
 
 
